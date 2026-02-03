@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LKs 网站推荐合集</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --background: oklch(0.9821 0 0);
+        --foreground: oklch(0.3211 0 0);
+        --card: oklch(1.0000 0 0);
+        --card-foreground: oklch(0.3211 0 0);
+        --popover: oklch(1.0000 0 0);
+        --popover-foreground: oklch(0.3211 0 0);
+        --primary: oklch(0.5676 0.2021 283.0838);
+        --primary-foreground: oklch(1.0000 0 0);
+        --secondary: oklch(0.8214 0.0720 249.3482);
+        --secondary-foreground: oklch(0.3211 0 0);
+        --muted: oklch(0.8202 0.0213 91.6163);
+        --muted-foreground: oklch(0.5382 0 0);
+        --accent: oklch(0.6475 0.0642 117.4260);
+        --accent-foreground: oklch(1.0000 0 0);
+        --destructive: oklch(0.6368 0.2078 25.3313);
+        --destructive-foreground: oklch(1.0000 0 0);
+        --border: oklch(0.8699 0 0);
+        --input: oklch(0.8699 0 0);
+        --ring: oklch(0.5676 0.2021 283.0838);
+        --font-sans: 'Montserrat', sans-serif;
+        --font-serif: 'Playfair Display', serif;
+        --font-mono: 'Source Code Pro', monospace;
+        --radius: 0.5rem;
+        --shadow-2xs: 0px 5px 10px -2px hsl(0 0% 0% / 0.05);
+        --shadow-xs: 0px 5px 10px -2px hsl(0 0% 0% / 0.05);
+        --shadow-sm: 0px 5px 10px -2px hsl(0 0% 0% / 0.10), 0px 1px 2px -3px hsl(0 0% 0% / 0.10);
+        --shadow: 0px 5px 10px -2px hsl(0 0% 0% / 0.10), 0px 1px 2px -3px hsl(0 0% 0% / 0.10);
+        --shadow-md: 0px 5px 10px -2px hsl(0 0% 0% / 0.10), 0px 2px 4px -3px hsl(0 0% 0% / 0.10);
+        --shadow-lg: 0px 5px 10px -2px hsl(0 0% 0% / 0.10), 0px 4px 6px -3px hsl(0 0% 0% / 0.10);
+        --shadow-xl: 0px 5px 10px -2px hsl(0 0% 0% / 0.10), 0px 8px 10px -3px hsl(0 0% 0% / 0.10);
+        --shadow-2xl: 0px 5px 10px -2px hsl(0 0% 0% / 0.25);
+      }
+
+      .dark {
+        --background: oklch(0.2303 0.0125 264.2926);
+        --foreground: oklch(0.9219 0 0);
+        --card: oklch(0.3210 0.0078 223.6661);
+        --card-foreground: oklch(0.9219 0 0);
+        --popover: oklch(0.3210 0.0078 223.6661);
+        --popover-foreground: oklch(0.9219 0 0);
+        --primary: oklch(0.5676 0.2021 283.0838);
+        --primary-foreground: oklch(1.0000 0 0);
+        --secondary: oklch(0.3390 0.1793 301.6848);
+        --secondary-foreground: oklch(0.9219 0 0);
+        --muted: oklch(0.3867 0 0);
+        --muted-foreground: oklch(0.7155 0 0);
+        --accent: oklch(0.6746 0.1414 261.3380);
+        --accent-foreground: oklch(0.9219 0 0);
+        --border: oklch(0.3867 0 0);
+        --input: oklch(0.3867 0 0);
+        --ring: oklch(0.5676 0.2021 283.0838);
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--foreground);
+        font-family: var(--font-sans);
+        margin: 0;
+        overflow-x: hidden;
+        transition: background-color 0.3s ease;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--background);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--border);
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--primary);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: 'var(--background)',
+              foreground: 'var(--foreground)',
+              card: 'var(--card)',
+              'card-foreground': 'var(--card-foreground)',
+              primary: 'var(--primary)',
+              'primary-foreground': 'var(--primary-foreground)',
+              secondary: 'var(--secondary)',
+              'secondary-foreground': 'var(--secondary-foreground)',
+              muted: 'var(--muted)',
+              'muted-foreground': 'var(--muted-foreground)',
+              accent: 'var(--accent)',
+              'accent-foreground': 'var(--accent-foreground)',
+              border: 'var(--border)',
+              ring: 'var(--ring)',
+            },
+            borderRadius: {
+              lg: 'var(--radius)',
+              md: 'calc(var(--radius) - 2px)',
+              sm: 'calc(var(--radius) - 4px)',
+            },
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+              mono: ['Source Code Pro', 'monospace'],
+            },
+            boxShadow: {
+              '2xs': 'var(--shadow-2xs)',
+              'xs': 'var(--shadow-xs)',
+              'sm': 'var(--shadow-sm)',
+              'DEFAULT': 'var(--shadow)',
+              'md': 'var(--shadow-md)',
+              'lg': 'var(--shadow-lg)',
+              'xl': 'var(--shadow-xl)',
+              '2xl': 'var(--shadow-2xl)',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
